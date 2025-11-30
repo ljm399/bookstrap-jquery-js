@@ -1,0 +1,67 @@
+/* 导航栏重置 */
+.navbar.navbar-expand-lg.navbar-light.bg-light {
+  padding-bottom: 0 !important;
+  padding-top: 0 !important;
+  position: relative;
+}
+
+/* 导航栏logo */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand img{
+  height: 32px;
+}
+
+.navbar-brand span{
+  /* 目的为了调制文字的位置 */
+  height: 32px;
+  line-height: 27px;
+}
+
+/* 导航栏列表 */
+.text-link {
+  font-weight: 700;
+  height: 60px;
+  margin: 0 30px;
+  line-height: 60px;  
+  /* padding: 0 30px; */
+  font-size: var(--font-size);
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+
+.navbar-nav .text-link.active>span,.navbar-nav .text-link:hover span {
+  color: var(--theme-color);
+  border-bottom: 2px solid var(--theme-color);
+}
+
+@media(max-width: 992px) {
+  .navbar-toggler{
+    border: none;
+    padding:0;
+  } 
+  .navbar-toggler img {
+    height: 25px;
+    font-weight: 600;
+  }
+
+  #navbarNav{
+    position:absolute;
+
+    /* top100%即到达父元素的底部 */
+    top: calc(100% + 1px);
+    width: 100%;
+    background-color: var(--bg-nav-color);
+    color:#fff;
+    
+    /* 由于父元素有padding-left:16px,所以子元素用marginleft去抵消 */
+    margin: 0 -1.5rem;
+    z-index: 99;
+  }
+}
+
+

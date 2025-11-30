@@ -1,0 +1,84 @@
+.target-customer {
+  min-height: 265px;
+  background-color: var(--bg-target-color);
+}
+
+.target-customer .title {
+  height: 80px;
+  line-height: 80px;
+  font-size: 30px;
+  color: var(--title-color);
+  font-weight: normal;
+}
+
+.target-customer .row .item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 100;
+  height: 135px;
+}
+
+.target-customer .row .item img {
+  height: 60px;
+  opacity: 0.3;
+}
+
+.target-customer .item .sub-title {
+  /* 居中方式 */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.5s ease-in;
+  z-index: 99;
+  font-size: 24px;
+  color: var(--title-color);
+}
+
+.target-customer .item .desc {
+  position: absolute;
+  opacity: 0;
+  z-index: 99;
+  top: 85%;
+  left: 50%;
+  width: 100%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  transition: all 0.5s ease-in;
+}
+
+/* 查看效果,把手机模式去掉,用浏览器 */
+@media (min-width: 768px) {
+  .target-customer .item:hover .sub-title { 
+    top: 35%
+  }
+
+  .target-customer .item:hover .desc {
+    /* 你在boostrasp中设置了d-none 则在这里不行 */
+    /* 而且不要用display来控制，因为display: none->block, 没有过渡效果,性能不变 */
+    /* display: block; */
+    top: 73%;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .target-customer .item .sub-title {
+    top: 40%;
+    font-size: 16px;
+  }
+  .target-customer .item .desc {
+    top: 75%;
+    opacity: 1;
+    font-size: 14px;
+  }
+
+  .target-customer .row .item:nth-child(odd) {
+    background-color: #fff;
+  }
+  .target-customer .row .item:nth-child(even) {
+    background-color: var(--bg-target-color);
+  }
+}

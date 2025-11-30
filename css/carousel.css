@@ -1,0 +1,19 @@
+#carouselExampleIndicators>.carousel-indicators>li {
+  background-color: #000 !important;
+}
+#carouselExampleIndicators .carousel-control-next-icon.right {
+  background-image: url(../img/indicator-right.svg);
+}
+#carouselExampleIndicators .carousel-control-prev-icon.left {
+  background-image: url(../img/indicator-left.svg);
+}
+
+/* 轮播图:小的图片宽高保持一致 */
+#carouselExampleIndicators .carousel-item {
+  height: 300px;
+}
+
+#carouselExampleIndicators .carousel-item img {
+  height: 100%;
+  object-fit: cover;
+}
